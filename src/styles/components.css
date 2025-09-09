@@ -1,0 +1,16 @@
+/* Helper layouts */
+.center{display:flex; align-items:center; justify-content:center; text-align:center}
+.hero{padding-top:6rem; padding-bottom:4rem}
+.subtitle{color:var(--muted); font-size:1.05rem; text-align:center; margin-bottom:2rem}
+
+/* Skill chips + bars */
+.chips{display:flex; gap:.6rem; flex-wrap:wrap}
+.chip{padding:.45rem .75rem; border-radius:999px; background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.08)}
+.bar{height:10px; background:#111; border:1px solid rgba(255,255,255,.08); border-radius:999px; overflow:hidden}
+.bar > span{display:block; height:100%; background:linear-gradient(90deg, var(--secondary), var(--primary))}
+
+/* Timeline */
+.timeline{position:relative; padding-left:1.4rem}
+.timeline::before{content:""; position:absolute; left:.5rem; top:.2rem; bottom:.2rem; width:2px; background:rgba(255,255,255,.1)}
+.ti{position:relative; margin-bottom:1.2rem; padding-left:1rem}
+.ti::before{content:""; position:absolute; left:-.12rem; top:.35rem; width:.6rem; height:.6rem; background:var(--secondary); border-radius:50%; box-shadow:0 0 0 3px rgba(0,194,255,.18)}

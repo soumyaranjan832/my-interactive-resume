@@ -1,0 +1,36 @@
+/* Landing title letters */
+#title{margin:0 0 1rem; text-align:center; user-select:none}
+.letter{display:inline-block; position:relative; color:#000; -webkit-text-stroke:2px transparent; transition:transform .15s ease}
+.letter:hover{transform:translateY(-4px) scale(1.04)}
+
+/* Fade/slide utilities */
+.fade-in{opacity:0; animation:fadeIn .6s ease .1s forwards}
+@keyframes fadeIn{to{opacity:1}}
+.slide-up{opacity:0; transform:translateY(12px); animation:slideUp .6s ease .15s forwards}
+@keyframes slideUp{to{opacity:1; transform:translateY(0)}}
+
+/* Cards + glow */
+.card{background:var(--panel); border:1px solid rgba(255,255,255,.08); border-radius:14px; padding:1.4rem; backdrop-filter:blur(10px); transition:transform .25s ease, box-shadow .25s ease, border-color .25s ease}
+.card:hover{transform:translateY(-6px); box-shadow:var(--glow); border-color:rgba(0,194,255,.35)}
+
+/* Grid */
+.grid{display:grid; gap:1.2rem}
+.grid-3{grid-template-columns:repeat(auto-fit, minmax(260px,1fr))}
+
+/* Buttons */
+.btn{display:inline-flex; align-items:center; gap:.5rem; padding:.8rem 1.2rem; border-radius:10px; background:linear-gradient(90deg, var(--secondary), var(--primary)); color:white; border:none; cursor:pointer; transition:transform .2s ease, box-shadow .2s ease}
+.btn:hover{transform:translateY(-3px); box-shadow:0 8px 24px rgba(127,0,255,.35)}
+
+/* Inputs */
+.input, .textarea{width:100%; background:#0f0f11; color:var(--text); border:1px solid rgba(255,255,255,.08); padding:.9rem 1rem; border-radius:10px; outline:none; transition:border-color .2s ease, box-shadow .2s ease}
+.input:focus, .textarea:focus{border-color:rgba(0,194,255,.5); box-shadow:0 0 0 3px rgba(0,194,255,.15)}
+.textarea{min-height:140px; resize:vertical}
+
+/* Navbar + footer */
+.nav{position:sticky; top:0; backdrop-filter:blur(12px); background:rgba(10,10,10,.65); border-bottom:1px solid rgba(255,255,255,.08); z-index:50}
+.nav-inner{display:flex; align-items:center; justify-content:space-between; gap:1rem; padding:1rem 2rem; max-width:1160px; margin:0 auto}
+.brand{display:flex; align-items:center; gap:.6rem; font-weight:600}
+.nav-links{display:flex; align-items:center; gap:.5rem; flex-wrap:wrap}
+.nav-item{padding:.5rem .9rem; border-radius:10px; border:1px solid transparent}
+.nav-item:hover{border-color:rgba(255,255,255,.12); background:rgba(255,255,255,.04)}
+.footer{border-top:1px solid rgba(255,255,255,.08); padding:2rem; text-align:center; color:var(--muted)}
